@@ -8,7 +8,7 @@ Hoje percebi que faltava algumas funcionalidades básicas, e tabelas no banco de
 
 Então para acrescentar a funcionalidade, criei as duas tabelas no banco de dados.
 Para colocar em produção corretamente, preciso:
-## * Tabela produto_pedido *
+## **Tabela produto_pedido**
 **OPÇÃO 1:**
   - Preciso criar ela vazia.
   - Olhar na antiga 'pedidos', e passar manualmente os dados do produto para ela.
@@ -17,6 +17,6 @@ Para colocar em produção corretamente, preciso:
 **OPÇÃO 2:**
   - Deletar as informações anteriores, e já cadastrar com o código novo.
 
-**## Tabela forma_pagamento**
+## **Tabela forma_pagamento**
  - Importar a criação da tabela
  - Importar os valores existentes
