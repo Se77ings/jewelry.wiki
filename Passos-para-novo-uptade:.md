@@ -6,7 +6,7 @@ Hoje percebi que faltava algumas funcionalidades básicas, e tabelas no banco de
 * Faltou criar então a tabela que armazena os pedidos.
 * Faltou criar uma tabela de forma de pagamento e vinculá-la ao pedido.
 
-Então para acrescentar a funcionalidade, criei as duas tabelas no banco de dados.
+Então para acrescentar a funcionalidade, criei as duas tabelas no banco de dados.  
 Para colocar em produção corretamente, preciso:
 ## **Tabela produto_pedido**
 **OPÇÃO 1:**
