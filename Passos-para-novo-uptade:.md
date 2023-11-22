@@ -20,3 +20,4 @@ Para colocar em produção corretamente, preciso:
 ## **Tabela forma_pagamento**
  - Importar a criação da tabela
  - Importar os valores existentes
+ - Acrescentar uma coluna na tabela 'pedidos' para fazer referencia à forma de pagamento
